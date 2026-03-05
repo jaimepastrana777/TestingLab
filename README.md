@@ -1,4 +1,3 @@
-/*
  * ¡La Tierra Media está en guerra! En ella lucharán razas leales
  * a Sauron contra otras bondadosas que no quieren que el mal reine
  * sobre sus tierras.
@@ -17,4 +16,3 @@
  * Ej: 1 Peloso pierde contra 1 Orco
  *     2 Pelosos empatan contra 1 Orco
  *     3 Pelosos ganan a 1 Orco
- */
